@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "3bdf07bdbd6814b526bd622e2f5a109cf5de9b25",
+    "author": "Rohit Goswami <rgoswami@ieee.org>",
+    "time": "2026-12-07T13:47:15Z",
+    "files": 7,
+    "merge": false,
+    "message": "ci(supply-chain): pin GitHub Actions to commit SHAs\n"
+  },
+  "repo": "https://github.com/ropensci/fastMatMR",
+  "pkg": "fastMatMR",
+  "time": "2026-12-07T13:56:05Z"
+}
