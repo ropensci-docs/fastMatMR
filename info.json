@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "be40d7d8d17bf5f7317d4eb584eb5a3a4e697666",
+    "author": "Rohit Goswami <rgoswami@ieee.org>",
+    "time": "2026-12-19T09:05:34Z",
+    "files": 2,
+    "merge": false,
+    "message": "fix(reader,renv): enforce Matrix Market symmetry/bounds checks and boolean env parsing\n"
+  },
+  "repo": "https://github.com/ropensci/fastMatMR",
+  "pkg": "fastMatMR",
+  "time": "2026-12-19T09:56:30Z"
+}
